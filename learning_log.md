@@ -10,3 +10,15 @@
 
 - Learning Git and GitHub differences.
 - Understood the Git workflow.
+
+## Day 3
+
+- Learned about git branches.
+- Understood independent development.
+- Practised creating a new branch.
+
+## Day 6
+
+- Learned the Pull Request workflow.
+- Understood code review.
+- Practised preparing changes for submission.
